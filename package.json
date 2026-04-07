@@ -1,0 +1,30 @@
+{
+  "name": "game-1-",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hi! This is a Rock Paper Scissors game I built for my project. It's more than just a simple game because I added some cool features like streaks and history moves (which was a bit hard for me but I did it!).",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/esachdev28/RPS-Battle-Arena-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/esachdev28/RPS-Battle-Arena-/issues"
+  },
+  "homepage": "https://github.com/esachdev28/RPS-Battle-Arena-#readme",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite": "^8.0.7"
+  }
+}
